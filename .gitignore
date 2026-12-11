@@ -1,0 +1,9 @@
+output/
+test_*/
+video_tests/
+.env
+*.env
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

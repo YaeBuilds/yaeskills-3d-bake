@@ -1,0 +1,50 @@
+YaeBuilds Free-Use & Attribution License (Source-Available)
+
+Copyright (c) 2026 YaeBuilds (@yaebuilds)
+Repository: https://github.com/YaeBuilds/yaeskills-3d-bake
+YouTube:    https://youtube.com/@yaebuilds
+
+1. FREE USE FOR PERSONAL & COMMERCIAL ROBLOX GAMES (GRANTED)
+   You are granted a free, worldwide, non-exclusive license to download,
+   install, run, and modify this software ("Software") to process 3D assets
+   for both personal AND commercial/monetized games, experiences, and videos
+   (including Robux-monetized Roblox experiences).
+
+   All 3D models, textures, and Credits.luau files YOU generate using this
+   Software belong to you (subject to the original 3D asset's license, such
+   as CC0 or CC-BY).
+
+2. NO REBRANDING, STEALING, OR RESELLING THE TOOL (RESTRICTED)
+   Without prior written permission from YaeBuilds, you may NOT:
+   (a) Re-upload, mirror, or redistribute this Software (or substantially
+       similar copies of it) under a different name, brand, author, or logo
+       as your own tool, template, or AI skill pack;
+   (b) Remove, hide, or alter YaeBuilds copyright notices, attribution
+       headers, the NOTICE file, or this LICENSE file;
+   (c) Sell, paywall, sublicense, or bundle this Software itself inside a
+       paid product, paid Discord/Patreon pack, paid course download, or
+       commercial SaaS service.
+
+3. PUBLIC FORKS & MODIFICATIONS
+   You may fork this repository on GitHub and submit pull requests or share
+   modifications publicly, provided that:
+   (a) This LICENSE and NOTICE file remain intact and unmodified;
+   (b) You prominently credit YaeBuilds and link back to
+       https://github.com/YaeBuilds/yaeskills-3d-bake and
+       https://youtube.com/@yaebuilds in your README and release notes;
+   (c) You clearly mark your changes so your fork is not represented as an
+       official YaeBuilds release.
+
+4. SCOPE & THIRD-PARTY TOOLS
+   This license applies solely to YaeBuilds' original code, documentation,
+   and Agent Skill files in this repository. It does not restrict anyone
+   from independently writing their own Blender/Roblox scripts, nor does it
+   claim ownership over third-party tools or platforms (including Blender,
+   Poly Haven, Sketchfab, Sculta, or Roblox Studio).
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+   IN NO EVENT SHALL YAEBUILDS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
